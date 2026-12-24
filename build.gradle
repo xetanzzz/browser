@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+    namespace 'com.saya.adblock'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.saya.browserpribadi'
+        minSdk 24
+        targetSdk 32
+        versionCode 4
+        versionName '2.2'
+    }
+    sourceSets { main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.srcDirs = ['java']
+        res.srcDirs = ['res']
+    } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { checkReleaseBuilds false }
+}
